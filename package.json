@@ -1,0 +1,19 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solutions de l'Advent of Code 2026",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "day": "node run.ts",
+    "test": "node --test",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^6.0.3"
+  }
+}
